@@ -121,6 +121,12 @@ p { margin: 0; }
 .nav-links a:hover { color: var(--text); }
 .nav-links a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--gold); }
 .nav-links .sep { width: 1px; height: 1rem; background: var(--line); }
+.nav-cta { display: flex; align-items: center; gap: 1.1rem; }
+.nav-signin { color: var(--muted); text-decoration: none; font-size: 0.92rem; padding-block: 0.2rem; }
+.nav-signin:hover { color: var(--gold); }
+.web-cta { border-top: 1px solid var(--line); padding-block: 2.6rem; text-align: center; }
+.web-cta h2 { font-family: var(--f-display); font-weight: 500; font-size: 1.5rem; margin-bottom: 0.6rem; }
+.web-cta p { color: var(--muted); max-width: 34rem; margin: 0 auto 1.3rem; }
 @media (max-width: 760px) {
   .nav-links { order: 3; width: 100%; gap: 1.2rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 0.2rem; }
   .nav-links::-webkit-scrollbar { display: none; }
@@ -1002,7 +1008,10 @@ button.dd:hover { border-color: var(--gold); }
     <a href="#tour">Tour</a>
     <a href="#plans" data-nav="plans">Plans</a>
   </nav>
-  <a class="btn btn-gold btn-sm" href="#get">Get the app</a>
+  <div class="nav-cta">
+    <a class="nav-signin" href="/app">Sign in</a>
+    <a class="btn btn-gold btn-sm" href="#get">Get the app</a>
+  </div>
 </header>
 
 <main>
@@ -1198,6 +1207,14 @@ button.dd:hover { border-color: var(--gold); }
   </div>
 </section>
 </main>
+
+<section class="web-cta">
+  <div class="wrap">
+    <h2>Prefer your browser?</h2>
+    <p>AURUM VAULT also runs on the web &mdash; no install. Sign in with the same account as your app and open your vault in any browser.</p>
+    <a class="btn btn-line" href="/app">Open the web app</a>
+  </div>
+</section>
 
 <footer>
   <div class="wrap foot-links">
